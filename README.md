@@ -17,6 +17,6 @@ python calculator.py
 | `multiply(a, b)` | Returns the product of a and b |
 | `divide(a, b)` | Returns the quotient of a and b |
 
-## Requirments
+## Requirements
 
 - Python 3.6+
